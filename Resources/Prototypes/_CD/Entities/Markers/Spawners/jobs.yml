@@ -7,7 +7,7 @@
   abstract: true
   name: arrivals job spawn
   components:
-  - type: ArrivalsSpawnPoint
+  # - type: ArrivalsSpawnPoint # Lamplight - Disable Arrivals
   - type: Sprite
     sprite: Markers/jobs.rsi
 
@@ -26,9 +26,11 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: cargo
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - CargoTechnician
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - CargoTechnician
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -39,9 +41,11 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: quartermaster
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - Quartermaster
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - Quartermaster
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -52,9 +56,11 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: salvage
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - SalvageSpecialist
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - SalvageSpecialist
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -67,9 +73,11 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: captain
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - Captain
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - Captain
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -80,9 +88,11 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: headofpersonnel
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - HeadOfPersonnel
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - HeadOfPersonnel
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -95,9 +105,11 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: atmospheric technician
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - AtmosphericTechnician
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - AtmosphericTechnician
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -108,9 +120,11 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: chief engineer
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - ChiefEngineer
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - ChiefEngineer
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -121,10 +135,12 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: engineering
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - StationEngineer
-      - TechnicalAssistant
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - StationEngineer
+  #     - TechnicalAssistant
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -137,9 +153,11 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: chemist
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - Chemist
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - Chemist
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -150,9 +168,11 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: chief medical officer
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - ChiefMedicalOfficer
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - ChiefMedicalOfficer
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -163,11 +183,13 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: medical
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - Paramedic
-      - MedicalDoctor
-      - MedicalIntern
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - Paramedic
+  #     - MedicalDoctor
+  #     - MedicalIntern
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -180,9 +202,11 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: research director
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - ResearchDirector
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - ResearchDirector
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -193,10 +217,12 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: science
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - Scientist
-      - ResearchAssistant
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - Scientist
+  #     - ResearchAssistant
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -209,9 +235,11 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: detective
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - Detective
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - Detective
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -222,9 +250,11 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: head of security
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - HeadOfSecurity
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - HeadOfSecurity
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -235,10 +265,12 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: security
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - SecurityOfficer
-      - SecurityCadet
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - SecurityOfficer
+  #     - SecurityCadet
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -249,9 +281,11 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: warden
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - Warden
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - Warden
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green
@@ -264,9 +298,11 @@
   parent: ArrivalsSpawnPointJobBase
   suffix: prisoner
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-      - Prisoner
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #     - Prisoner
+  # Lamplight End
   - type: Sprite
     layers:
       - state: green

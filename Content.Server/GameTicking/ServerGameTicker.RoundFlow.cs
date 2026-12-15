@@ -1,6 +1,6 @@
 using System.Linq;
 using System.Numerics;
-using Content.Server._Moffstation.Shuttles.Components;
+// using Content.Server._Moffstation.Shuttles.Components; Lamplight
 using Content.Server.Announcements;
 using Content.Server.Discord;
 using Content.Server.GameTicking.Events;
@@ -435,9 +435,11 @@ public sealed partial class ServerGameTicker
         SendStatusToAll();
         ReqWindowAttentionAll();
         UpdateLateJoinStatus();
-        // Moff - Evac arrivals
-        if (!EntityQuery<MoffTransitShuttleComponent>().Any())
+        // Lamplight Start - Disable Arrivals
+        AnnounceRound();
+        /* if (!EntityQuery<MoffTransitShuttleComponent>().Any())
             AnnounceRound();
+        Lamplight End */
         UpdateInfoText();
         SendRoundStartedDiscordMessage();
 
@@ -847,7 +849,7 @@ public sealed partial class ServerGameTicker
         }
     }
 
-    public void AnnounceRound() // Moff - Evac arrivals
+    private void AnnounceRound() // Lamplight - Disable Arrivals
     {
         if (CurrentPreset == null)
             return;

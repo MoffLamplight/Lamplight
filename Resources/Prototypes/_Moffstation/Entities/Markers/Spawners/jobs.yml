@@ -7,9 +7,11 @@
   id: ArrivalsSpawnPointReporter
   suffix: reporter
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-    - Reporter
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #   - Reporter
+  # Lamplight End
   - type: Sprite
     layers:
     - state: green
@@ -20,9 +22,11 @@
   id: ArrivalsSpawnPointClown
   suffix: clown
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-    - Clown
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #   - Clown
+  # Lamplight End
   - type: Sprite
     layers:
     - state: green
@@ -33,9 +37,11 @@
   id: ArrivalsSpawnPointMime
   suffix: mime
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-    - Mime
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #   - Mime
+  # Lamplight End
   - type: Sprite
     layers:
     - state: green
@@ -46,9 +52,11 @@
   id: ArrivalsSpawnPointServiceWorker
   suffix: service worker
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-    - ServiceWorker
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #   - ServiceWorker
+  # Lamplight End
   - type: Sprite
     layers:
     - state: green
@@ -59,9 +67,11 @@
   id: ArrivalsSpawnPointBartender
   suffix: bartender
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-    - Bartender
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #   - Bartender
+  # Lamplight End
   - type: Sprite
     layers:
     - state: green
@@ -72,9 +82,11 @@
   id: ArrivalsSpawnPointChef
   suffix: chef
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-    - Chef
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #   - Chef
+  # Lamplight End
   - type: Sprite
     layers:
     - state: green
@@ -85,9 +97,11 @@
   id: ArrivalsSpawnPointBotanist
   suffix: botanist
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-    - Botanist
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #   - Botanist
+  # Lamplight End
   - type: Sprite
     layers:
     - state: green
@@ -98,9 +112,11 @@
   id: ArrivalsSpawnPointJanitor
   suffix: janitor
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-    - Janitor
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #   - Janitor
+  # Lamplight End
   - type: Sprite
     layers:
     - state: green
@@ -111,9 +127,11 @@
   id: ArrivalsSpawnPointMusician
   suffix: musician
   components:
-  - type: ArrivalsSpawnPoint
-    jobs:
-    - Musician
+  # Lamplight Start - Disable Arrivals
+  # - type: ArrivalsSpawnPoint
+  #   jobs:
+  #   - Musician
+  # Lamplight End
   - type: Sprite
     layers:
     - state: green

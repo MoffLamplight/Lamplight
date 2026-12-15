@@ -1,3 +1,4 @@
+/* Lamplight Start - Disable Arrivals
 using System.Linq;
 using System.Numerics;
 using Content.Server._Moffstation.Shuttles.Components;
@@ -221,3 +222,4 @@ public sealed partial class MoffTransitShuttleSystem : EntitySystem
         }
     }
 }
+Lamplight End */

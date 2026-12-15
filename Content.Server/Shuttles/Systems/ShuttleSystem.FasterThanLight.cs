@@ -382,10 +382,12 @@ public sealed partial class ShuttleSystem
         var uid = entity.Owner;
         var comp = entity.Comp1;
         var xform = Transform(entity);
-        // Moff start - Evac arrivals
+        // Lamplight Start - Disable Arrivals
+        DoTheDinosaur(xform);
+        /* Lamplight Start - Disable Arrivals
         if (comp.KnockdownOnStart)
             DoTheDinosaur(xform);
-        // Moff end
+        Lamplight End */
 
         comp.State = FTLState.Travelling;
         var fromMapUid = xform.MapUid;

@@ -1,3 +1,4 @@
+/* Lamplight Start - Disable Arrivals
 using Content.Server._Moffstation.Shuttles.Components;
 
 namespace Content.Server.Shuttles.Systems;
@@ -16,3 +17,4 @@ public sealed partial class EmergencyShuttleSystem
 /// Raised on the emergency shuttle when it FTLs, cancels if the trip isn't the evac departure that ends the round.
 [ByRefEvent]
 public record struct EvacShuttleDepartureCheckEvent(bool Cancelled = false);
+Lamplight End */

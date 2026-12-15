@@ -152,13 +152,13 @@ public sealed partial class JobPrototype : IPrototype
     [DataField]
     public List<ProtoId<GuideEntryPrototype>>? Guides;
 
-    // Moffstation - Begin
-    /// <summary>
-    /// Moffstation - If this is enabled, the job will not use the arrivals spawners
-    /// </summary>
-    [DataField]
-    public bool IgnoreArrivals;
-    // Moffstation - End
+    // Lamplight Start - Disable Arrivals
+    ///// <summary>
+    ///// Moffstation - If this is enabled, the job will not use the arrivals spawners
+    ///// </summary>
+    // [DataField]
+    // public bool IgnoreArrivals;
+    // Lamplight End
     }
 
 /// <summary>

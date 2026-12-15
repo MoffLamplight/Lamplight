@@ -138,6 +138,7 @@ public sealed class MoffCCVars
     public static readonly CVarDef<float> ArrivalsRange =
         CVarDef.Create("shuttle.arrivals_range", 50f, CVar.SERVERONLY);
 
+    /* Lamplight Start - Disable Arrivals
     /// <summary>
     ///     How long the evac shuttle spends in FTL when bringing the crew in at round start
     /// </summary>
@@ -149,6 +150,7 @@ public sealed class MoffCCVars
     /// </summary>
     public static readonly CVarDef<float> TransitArrivalDockTime =
         CVarDef.Create("shuttle.evac_arrival_dock_time", 60f, CVar.SERVERONLY);
+    Lamplight End */
 
     /*
      * Patreon
