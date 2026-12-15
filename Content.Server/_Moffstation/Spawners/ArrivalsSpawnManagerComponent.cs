@@ -23,6 +23,8 @@ public sealed partial class ArrivalsSpawnManagerComponent : Component
     public ProtoId<AntagPrototype> OpeningShiftProto= "OpeningShift";
 }
 
+/* Lamplight Start - Disable Arrivals
 /// Used to find the grid used to function as an arrivals point right now
 [ByRefEvent]
 public record struct GetArrivalsSpawnGridEvent(EntityUid? Grid = null);
+Lamplight End */

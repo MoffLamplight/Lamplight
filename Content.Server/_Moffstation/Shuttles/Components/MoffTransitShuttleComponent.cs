@@ -1,3 +1,4 @@
+/* Lamplight Start - Disable Arrivals
 using Content.Server._Moffstation.Shuttles.Systems;
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom;
 
@@ -23,3 +24,4 @@ public enum TransitShuttleState : byte
     Docked,
     Returning,
 }
+Lamplight End */

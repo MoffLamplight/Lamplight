@@ -63,11 +63,13 @@ public sealed partial class ArrivalsSpawnPointSystem : EntitySystem
         if (job.IgnoreArrivals)
             return;
 
+        /* Lamplight Start - Disable Arrivals
         // See if we have a grid functioning as an arrivals point
         var gridEv = new GetArrivalsSpawnGridEvent();
         RaiseLocalEvent(args.Station, ref gridEv);
         if (gridEv.Grid is not { } spawnGrid)
             return;
+        Lamplight End */
 
         var manager = GetManager();
         // Check if they're gonna be in the opening shift
@@ -89,8 +91,10 @@ public sealed partial class ArrivalsSpawnPointSystem : EntitySystem
         // Get them in a list so we can do list things
         while (query.MoveNext(out var spawnUid, out var spawnPoint))
         {
+            /* Lamplight Start - Disable Arrivals
             if (Transform(spawnUid).GridUid != spawnGrid)
                 continue;
+            Lamplight End */
 
             spawnsList.Add((spawnUid, spawnPoint));
         }

@@ -198,10 +198,10 @@ public sealed partial class EmergencyShuttleSystem : SharedEmergencyShuttleSyste
     /// </summary>
     private void OnEmergencyFTL(EntityUid uid, EmergencyShuttleComponent component, ref FTLStartedEvent args)
     {
-        // Moff start - Evac arrivals
+        /* Lamplight Start - Disable Arrivals
         if (!IsEvacDeparture(uid))
             return;
-        // Moff end
+        Lamplight End */
 
         var ftlTime = TimeSpan.FromSeconds
         (
@@ -229,10 +229,10 @@ public sealed partial class EmergencyShuttleSystem : SharedEmergencyShuttleSyste
     /// </summary>
     private void OnEmergencyFTLComplete(EntityUid uid, EmergencyShuttleComponent component, ref FTLCompletedEvent args)
     {
-        // Moff start - Evac arrivals
+        /* Lamplight Start - Disable Arrivals
         if (!IsEvacDeparture(uid))
             return;
-        // Moff end
+        Lamplight End */
 
         var countdownTime = TimeSpan.FromSeconds(ConfigManager.GetCVar(CCVars.RoundRestartTime));
         var shuttle = args.Entity;
@@ -295,10 +295,10 @@ public sealed partial class EmergencyShuttleSystem : SharedEmergencyShuttleSyste
             };
         }
 
-        // Moff start - Evac arrivals
+        /* Lamplight Start - Disable Arrivals
         // We have to undock manually otherwise it can get stuck
         _dock.UndockDocks(stationShuttle.EmergencyShuttle.Value);
-        // Moff end
+        Lamplight End */
 
         ShuttleDockResultType resultType;
         if (_shuttle.TryFTLDock(stationShuttle.EmergencyShuttle.Value, shuttle, targetGrid.Value, out var config, DockTag))

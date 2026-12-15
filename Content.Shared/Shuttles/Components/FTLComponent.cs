@@ -62,9 +62,9 @@ public sealed partial class FTLComponent : Component
     [DataField]
     public EntityUid? TravelStream;
 
-    // Moff Start - Evac arrivals
+    /* Lamplight Start - Disable Arrivals
     /// Whether unbuckled mobs get knocked down when the shuttle jumps to hyperspace.
     [DataField]
     public bool KnockdownOnStart = true;
-    // Moff end
+    Lamplight End */
 }
