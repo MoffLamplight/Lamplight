@@ -18,7 +18,7 @@
   jobEntity: StationAiBrain
   jobPreviewEntity: PlayerStationAiPreview
   applyTraits: false
-  ignoreArrivals: true  # Moffstation - AI ignores arrivals
+  # ignoreArrivals: true  # Lamplight - Disable Arrivals
   # CD: Skip records
   special:
   - !type:AddComponentSpecial

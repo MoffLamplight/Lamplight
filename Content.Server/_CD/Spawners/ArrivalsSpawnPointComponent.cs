@@ -1,3 +1,4 @@
+/* Lamplight Start - Remove Arrivals
 using Content.Shared.Roles;
 using Robust.Shared.Prototypes;
 
@@ -15,3 +16,4 @@ public sealed partial class ArrivalsSpawnPointComponent : Component
     [DataField("jobs")]
     public List<ProtoId<JobPrototype>> JobIds = new();
 }
+Lamplight End */
