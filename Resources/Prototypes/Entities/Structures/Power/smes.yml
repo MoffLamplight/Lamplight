@@ -191,7 +191,7 @@
     collectionName: smes
     sprite: Structures/Power/smes.rsi
     state: advancedsmes-static
-  - type: BatteryRefillOnArrival # Moff - Evac arrivals
+  # - type: BatteryRefillOnArrival # Lamplight - Disable Arrivals
 
 - type: entity
   parent: SMESAdvanced
