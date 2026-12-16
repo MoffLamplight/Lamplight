@@ -10,7 +10,7 @@ on:
     - cron: '0 0 * * *'
 
 env:
-  UPSTREAM_REPO: space-wizards/space-station-14
+  UPSTREAM_REPO: moff-station/moff-station-14
   UPSTREAM_BRANCH: stable
   SYNC_BRANCH: upstream-sync
 
@@ -23,7 +23,7 @@ concurrency:
 
 jobs:
   sync:
-    if: github.repository == 'moff-station/moff-station-14'
+    if: github.repository == 'MoffLamplight/Lamplight'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout master
